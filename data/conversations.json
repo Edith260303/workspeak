@@ -1,0 +1,22 @@
+[
+    {
+      "id": 1,
+      "title": "Daily Standup",
+      "content": [
+        "Manager: Good morning. Can you give us a quick update on your tasks?",
+        "You: Sure. I’ve completed the API integration and started working on the UI fixes.",
+        "Manager: Great. Any blockers?",
+        "You: Not at the moment. I expect to finish by tomorrow."
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Requirement Discussion",
+      "content": [
+        "Product Manager: We need to adjust the feature scope.",
+        "You: Could you clarify which parts should be prioritized?",
+        "Product Manager: Focus on user authentication first.",
+        "You: Understood. I’ll update the timeline accordingly."
+      ]
+    }
+  ]
